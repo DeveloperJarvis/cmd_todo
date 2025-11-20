@@ -1,0 +1,8 @@
+[ ] Ride bike
+[X] Clean
+[ ] Watch tv
+[X] work
+[X] menu
+[ ] worked
+[ ] visit friend
+[X] clang
