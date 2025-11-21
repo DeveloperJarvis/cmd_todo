@@ -165,3 +165,67 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Contributions
 
 Feel free to fork this repository, make improvements, and submit pull requests. Contributions are always welcome!
+
+### Install GCC
+
+For Ubuntu:
+
+```bash
+sudo apt install gcc -y
+```
+
+## Compile using gcc
+
+```bash
+gcc -g -Wall -Wextra -o cmd_todo.out cmd_todo.c
+```
+
+## Execute the object file
+
+1. Simple execute
+
+```bash
+./cmd_todo.out
+```
+
+## For Windows:
+
+**NOTE** Clang will throw error for fopen is deprecated
+
+### Install clang
+
+1. Install Microsoft Visual Studio
+2. Add to your windows path:
+3. Win+ R > sysdm.cpl
+4. Advanced > Environment Variables
+5. System variables > Path > Edit
+6. Add (C:\Program Files\Microsoft Visual Studio\18\<Version>\VC\Tools\Llvm\bin
+   )
+
+### Compile using clang
+
+```bash
+clang -c cmd_todo.c -o cmd_todo.o
+clang cmd_todo.o -o cmd_todo_x64.exe
+```
+
+### Execute the object file
+
+1. Simple execute
+
+```bash
+cmd_todo_x64.exe
+```
+
+## Creating tag
+
+```bash
+# 1. Check existing tags
+git tag
+# 2. Create a valid tag
+git tag -a v1.0.0 -m "Release version 1.0.0"
+# or lightweight tag
+git tag v1.0.0
+# push tag to remote
+git push origin v1.0.0
+```
